@@ -5,11 +5,14 @@
 To connect computers in multiple networks using Open Shortest Path First Routing Protocol and to verify the connectivity between computers.
 
 # EQUIPMENTS REQUIRED
-
+   1) PC with i3 Processor
+   2) CPT software
 # IP ASSIGNMENT
+<img width="915" height="225" alt="image" src="https://github.com/user-attachments/assets/b75a6823-da74-4045-aa52-2308cbed1819" />
 
 # NETWORK DIAGRAM
 
+<img width="1600" height="1026" alt="WhatsApp Image 2026-12-09 at 11 05 25 AM" src="https://github.com/user-attachments/assets/5e13b6be-5cfc-4009-af96-b457594cab7d" />
 
 # PROCEDURE
 STEP 1: Open a Packet Tracer Software.
@@ -23,6 +26,7 @@ STEP 10: Verify the connectivity between PC Terminals in different networks usin
 STEP 11: Check the routing table in Delhi router and Chennai router using show ip route command
 
 # OUTPUT
+<img width="1600" height="1158" alt="WhatsApp Image 2026-12-09 at 11 05 10 AM" src="https://github.com/user-attachments/assets/1cecc896-ad05-4f74-b06a-5175baffa969" />
 
 
 
